@@ -144,16 +144,16 @@
         due: '',
         notes: 'learn how to use the new suit... instant kill mode is bad',
         completed: false
-      },
-    },
-    ui: {
-      completed: false
-    },
-    errors: {
-      login: ["Incorrect Username/Password"],
-      list: ["Title cannot be blank"],
-      Task: ["Task Name cannot be blank"]
-    },
-    session: { currentUserId: 1 }
-  }
+      }
+    }
+  },
+  ui: {
+    completed: false
+  },
+  errors: {
+    login: ["Incorrect Username/Password"],
+    list: ["Title cannot be blank"],
+    Task: ["Task Name cannot be blank"]
+  },
+  session: { currentUserId: 1 }
 }
