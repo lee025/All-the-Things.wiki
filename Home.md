@@ -1,7 +1,7 @@
 Welcome to the Full-Stack wiki!
 
-## Remember the Milk Design Documents
-Remember the Milk Live
+## All-the-Things Documents
+All the Things Live
 * MVP List
 * [Schema](https://github.com/lee025/Full-Stack/wiki/Schema)
 * Sample State
