@@ -1,3 +1,4 @@
+```ruby
 {
   entities: {
     users: {
