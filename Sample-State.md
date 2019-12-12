@@ -170,7 +170,7 @@
     completed: false
   },
   errors: {
-    login: ["Incorrect Username/Password"],
+    login: ["Invalid Username/Password"],
     list: ["Title cannot be blank"],
     Task: ["Task Name cannot be blank"]
   },
