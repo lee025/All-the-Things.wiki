@@ -6,46 +6,54 @@
         id: 1,
         username: 'ironman',
         email: 'tstark@starkindustries.com',
+        authoredListIds: [1]
       },
       2: {
         id: 2,
         username: 'fury',
-        email: 'fury@starkindustries.com'
+        email: 'fury@starkindustries.com',
+        authoredListIds: [2]
       },
       3: {
         id: 3,
         username: 'hulk',
-        email: 'hulk@starkindustries.com'
+        email: 'hulk@starkindustries.com',
+        authoredListIds: [3]
       }
       4: {
         id: 4;
         username: 'spiderman',
-        email: 'spider@starkindustries.com'
+        email: 'spider@starkindustries.com',
+        authoredListIds: [4]
       }
     },
     lists: {
       1: {
         id: 1,
         user_id: 1,
-        title: 'Bad Guys' # The Mandarin, Ultron, Obadiah, Thanos
+        title: 'Bad Guys',
+        listTaskIds: [1,2,3]
       },
       2: {
         id: 2,
         user_id: 2,
-        title: 'keep an eye on...'
+        title: 'keep an eye on...',
+        listTaskIds: [4,5,6]
       },
       3: {
         id: 3,
         user_id: 3,
-        title: 'SMASH'
+        title: 'SMASH',
+        listTaskIds: [7,8]
       },
       4: {
         id: 4,
         user_id: 4,
-        title: 'ToDo list'
+        title: 'ToDo list',
+        listTaskIds: [9,10,11]
       }
     },
-    items: {
+    tasks: {
       1: {
         id: 1,
         list_id: 1,
