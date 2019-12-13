@@ -1,0 +1,26 @@
+Our components are organized as follows:
+* `Root`
+   * `App`
+      * `NavBar`
+      * (main component goes here)
+      * `Footer`
+
+The following routes defined will render components between `Navbar` and `Footer`:
+
+* `/login`
+     * `SessionForm`
+* `/signup`
+     * `SessionForm`
+* `/lists/new`
+    * `ListForm`
+* `/lists/:listId`
+    * `ListShow`
+* `/lists/:listId/edit`
+    * `ListForm`
+* `/tasks/new`
+    * `TaskForm`
+* `/tasks/taskId`
+    * `ListShow`
+* `/tasks/:taskId/edit`
+    * `TaskForm`
+
