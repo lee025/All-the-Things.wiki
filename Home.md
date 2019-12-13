@@ -5,5 +5,5 @@ All the Things Live
 * MVP List
 * [Schema](https://github.com/lee025/Full-Stack/wiki/Schema)
 * [Sample State](https://github.com/lee025/All-the-Things/wiki/Sample-State)
-* Frontend Routes and Components
+* [Frontend Routes](https://github.com/lee025/All-the-Things/wiki/Frontend-Routes) 
 * Backend Routes
