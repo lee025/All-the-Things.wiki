@@ -30,25 +30,25 @@
     lists: {
       1: {
         id: 1,
-        user_id: 1,
+        userId: 1,
         title: 'Bad Guys',
         listTaskIds: [1,2,3]
       },
       2: {
         id: 2,
-        user_id: 2,
+        userId: 2,
         title: 'keep an eye on...',
         listTaskIds: [4,5,6]
       },
       3: {
         id: 3,
-        user_id: 3,
+        userId: 3,
         title: 'SMASH',
         listTaskIds: [7,8]
       },
       4: {
         id: 4,
-        user_id: 4,
+        userId: 4,
         title: 'ToDo list',
         listTaskIds: [9,10,11]
       }
@@ -56,8 +56,8 @@
     tasks: {
       1: {
         id: 1,
-        list_id: 1,
-        task_name: 'The Madarin'
+        listId: 1,
+        taskName: 'The Madarin'
         start: '',
         due: '',
         notes: 'find Aldrich Killian',
@@ -65,8 +65,8 @@
       },
       2: {
         id: 2,
-        list_id: 1,
-        task_name: 'Utron'
+        listId: 1,
+        taskName: 'Utron'
         start: '',
         due: '',
         notes: 'revenge for Jarvis',
@@ -74,8 +74,8 @@
       },
       3: {
         id: 3,
-        list_id: 1,
-        task_name: 'Thanos'
+        listId: 1,
+        taskName: 'Thanos'
         start: '',
         due: '',
         notes: 'absolutely no finger snapping',
@@ -83,8 +83,8 @@
       },
       4: {
         id: 4,
-        list_id: 2,
-        task_name: 'Tony Stark'
+        listId: 2,
+        taskName: 'Tony Stark'
         start: '',
         due: '',
         notes: '',
@@ -92,8 +92,8 @@
       },
       5: {
         id: 5,
-        list_id: 2,
-        task_name: 'Captain Marvel'
+        listId: 2,
+        taskName: 'Captain Marvel'
         start: '',
         due: '',
         notes: "don't lost the beeper...",
@@ -101,8 +101,8 @@
       },
       6: {
         id: 6,
-        list_id: 2,
-        task_name: 'Goose'
+        listId: 2,
+        taskName: 'Goose'
         start: '',
         due: '',
         notes: '',
@@ -110,8 +110,8 @@
       },
       7: {
         id: 7,
-        list_id: 3,
-        task_name: 'really big bad guys'
+        listId: 3,
+        taskName: 'really big bad guys'
         start: '',
         due: '',
         notes: '',
@@ -119,8 +119,8 @@
       },
       8: {
         id: 8,
-        list_id: 3,
-        task_name: '...bad guys'
+        listId: 3,
+        taskName: '...bad guys'
         start: '',
         due: '',
         notes: '',
@@ -128,8 +128,8 @@
       },
       9: {
         id: 9,
-        list_id: 4,
-        task_name: 'milk'
+        listId: 4,
+        taskName: 'milk'
         start: '',
         due: '',
         notes: 'for Aunt May',
@@ -137,8 +137,8 @@
       },
       10: {
         id: 10,
-        list_id: 4,
-        task_name: 'milk'
+        listId: 4,
+        taskName: 'milk'
         start: '',
         due: '',
         notes: 'for Aunt May',
@@ -146,8 +146,8 @@
       },
       11: {
         id: 11,
-        list_id: 4,
-        task_name: 'suit'
+        listId: 4,
+        taskName: 'suit'
         start: '',
         due: '',
         notes: 'learn how to use the new suit... instant kill mode is bad',
