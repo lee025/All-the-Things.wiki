@@ -23,4 +23,15 @@
 * `PATCH /api/lists/list_id/tasks/:id` - edit a task
 * `DELETE /api/lists/list_id/tasks/:id` - remove a task
 
+### tags
+* `GET /api/users/:user_id/tags` - return all tags of a user
+* `GET /api/user/user_id/tags/:id` - return a tag of a user
+* `GET /api/lists/list_id/tags` - return all tags of a list
+* `GET /api/lists/list_id/tags/:id` - return a tags of a list
+* `POST /api/lists/list_id/tags/:id` - create a tag
+* `PATCH /api/lists/list_id/tags/:id` - edit a tag
+* `DELETE /api/lists/list_id/tags/:id` - remove a tag
+
+
+
 
