@@ -4,6 +4,7 @@
 
 ### users
 * `POST /api/users` - Sign Up 
+* `PATCH /api/users/:id` - edit a user
 ### session
 * `POST /api/session` - Log In
 * `DELETE /api/session` - Log Out
