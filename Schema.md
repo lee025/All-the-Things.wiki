@@ -25,6 +25,7 @@
 | `updated_at`   | datetime    | not null                       |
 
 + `user_id` references `user`
++ index on `username`
 
 ## Tasks
 
@@ -39,4 +40,18 @@
 | `completed`    | boolean     | not null                        |
 
 + `list_id` references `list`
++ index on `list_id`
+
+## Tags
+
+| column name    | data type   | details                         |
+|:--------------:|:-----------:|:--------------------------------|
+| `id`           | integer     | not null, primary key           |
+| `tag_id`       | integer     | not null, foreign key, indexed  |
+| `list_id`      | integer     | not null, foreign key, indexed  |
+| `tag_name`     | string      | not null                        |
+
++ `list_id` references `list`
++ `tag_id` references `tag`
++ index on `tag_id`
 + index on `list_id`
