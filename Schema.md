@@ -38,6 +38,8 @@
 | `due`          | date        |                                 |
 | `notes`        | string      |                                 |
 | `completed`    | boolean     | not null                        |
+| `created_at`   | datetime    | not null                        |
+| `updated_at`   | datetime    | not null                        |
 
 + `list_id` references `list`
 + index on `list_id`
@@ -51,6 +53,8 @@
 | `list_id`      | integer     | not null, foreign key, indexed  |
 | `user_id`      | integer     | not null, foreign key, indexed  |
 | `tag_name`     | string      | not null                        |
+| `created_at`   | datetime    | not null                        |
+| `updated_at`   | datetime    | not null                        |
 
 + `tag_id` references `tag`
 + `list_id` references `list`
