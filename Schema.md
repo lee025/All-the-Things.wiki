@@ -49,9 +49,11 @@
 | `id`           | integer     | not null, primary key           |
 | `tag_id`       | integer     | not null, foreign key, indexed  |
 | `list_id`      | integer     | not null, foreign key, indexed  |
+| `user_id`      | integer     | not null, foreign key, indexed  |
 | `tag_name`     | string      | not null                        |
 
-+ `list_id` references `list`
 + `tag_id` references `tag`
++ `list_id` references `list`
++ `user_id` references `user`
 + index on `tag_id`
 + index on `list_id`
