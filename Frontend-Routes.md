@@ -13,7 +13,6 @@ The following routes defined will render components between `Navbar` and `Footer
      * `SessionForm`    
 
 
-
 * `/lists/new`
     * `ListForm`
 * `/lists/:listId`
@@ -24,14 +23,12 @@ The following routes defined will render components between `Navbar` and `Footer
     * `ListIndex`    
 
 
-
 * `/tasks/new`
     * `TaskForm`
 * `/tasks/taskId`
     * `ListShow`
 * `/tasks/:taskId/edit`
     * `TaskForm`    
-    
 
 
 * `/tags/new`
