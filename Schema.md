@@ -53,6 +53,7 @@
 | `list_id`      | integer     | not null, foreign key, indexed  |
 | `user_id`      | integer     | not null, foreign key, indexed  |
 | `tag_name`     | string      | not null                        |
+| `task_id`      | integer     |                                 |
 | `created_at`   | datetime    | not null                        |
 | `updated_at`   | datetime    | not null                        |
 
