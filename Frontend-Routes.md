@@ -10,22 +10,28 @@ The following routes defined will render components between `Navbar` and `Footer
 * `/login`
      * `SessionForm`
 * `/signup`
-     * `SessionForm`
+     * `SessionForm`    
+
 * `/lists/new`
     * `ListForm`
 * `/lists/:listId`
     * `ListShow`
 * `/lists/:listId/edit`
     * `ListForm`
+* `/lists/index`
+    * `ListIndex`    
+
 * `/tasks/new`
     * `TaskForm`
 * `/tasks/taskId`
     * `ListShow`
 * `/tasks/:taskId/edit`
-    * `TaskForm`
+    * `TaskForm`    
+    
 * `/tags/new`
     * `TagForm`
 * `/tags/tagId`
     * `TagShow`
 * `/tags/:tagId/edit`
     * `TagForm`
+
