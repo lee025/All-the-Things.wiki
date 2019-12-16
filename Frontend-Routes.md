@@ -23,4 +23,9 @@ The following routes defined will render components between `Navbar` and `Footer
     * `ListShow`
 * `/tasks/:taskId/edit`
     * `TaskForm`
-
+* `/tags/new`
+    * `TagForm`
+* `/tags/tagId`
+    * `TagShow`
+* `/tags/:tagId/edit`
+    * `TagForm`
