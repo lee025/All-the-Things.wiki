@@ -138,7 +138,7 @@
       10: {
         id: 10,
         listId: 4,
-        taskName: 'milk'
+        taskName: 'eggs'
         start: '',
         due: '',
         notes: 'for Aunt May',
@@ -152,6 +152,16 @@
         due: '',
         notes: 'learn how to use the new suit... instant kill mode is bad',
         completed: false
+      }
+    }
+    tags: {
+      1: {
+        id: 1,
+        tagId: 1,
+        listId: 4,
+        userId: 4,
+        tagName: groceries,
+        taskId: [9, 10]
       }
     }
   },
