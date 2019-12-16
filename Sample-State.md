@@ -6,25 +6,29 @@
         id: 1,
         username: 'ironman',
         email: 'tstark@starkindustries.com',
-        authoredListIds: [1]
+        authoredListIds: [1],
+        authoredTagIds: []
       },
       2: {
         id: 2,
         username: 'fury',
         email: 'fury@starkindustries.com',
-        authoredListIds: [2]
+        authoredListIds: [2],
+        authoredTagIds: []
       },
       3: {
         id: 3,
         username: 'hulk',
         email: 'hulk@starkindustries.com',
-        authoredListIds: [3]
+        authoredListIds: [3],
+        authoredTagIds: []
       }
       4: {
         id: 4;
         username: 'spiderman',
         email: 'spider@starkindustries.com',
-        authoredListIds: [4]
+        authoredListIds: [4],
+        authoredTagIds: [1]
       }
     },
     lists: {
