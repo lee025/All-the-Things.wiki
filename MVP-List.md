@@ -9,7 +9,6 @@ Use smart lists to help you organize and keep track of everything from day-to-da
 
 ### 2. New Account ( ~ 1 day )
   >  +  User can login/logout/signup
-  >  +  Guest Demo login
   >  +  Adequate styling
   >  +  Smooth, bug-free navigation
   >  +  Adequate and appropriate seeds to demonstrate the feature
