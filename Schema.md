@@ -25,7 +25,6 @@
 | `updated_at`   | datetime    | not null                       |
 
 + `user_id` references `user`
-+ index on `username`
 
 ## Tasks
 
